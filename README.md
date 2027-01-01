@@ -44,7 +44,7 @@ AmirLauncher is a small, modern launcher for **Minecraft Java Edition** on Windo
 
 ### Good to know
 
-- **No Microsoft sign-in (yet).** AmirLauncher currently supports offline accounts only.
+- **No Microsoft sign-in (yet).** AmirLauncher currently supports offline accounts(crack) only.
 - **Skins are local.** Because offline accounts do not use Mojang's skin servers, your skin is applied through a resource pack and is visible **to you only**. It works on Minecraft 1.8 and newer, and only 64×64 skins are accepted.
 - **Unsigned installer.** The installer is not code-signed, so Windows SmartScreen may show a warning. Choose *More info → Run anyway*.
 - **Windows only.** Windows 10 and 11 (64-bit).
@@ -93,7 +93,7 @@ AmirLauncher یک لانچر سبک و مدرن برای **Minecraft Java Editio
 
 ### خوب است بدانید
 
-- **ورود با مایکروسافت فعلاً نیست.** در حال حاضر فقط حساب آفلاین پشتیبانی می‌شود.
+- **ورود با مایکروسافت فعلاً نیست.** در حال حاضر فقط حساب آفلاین(کرکی) پشتیبانی می‌شود.
 - **اسکین فقط محلی است.** حساب‌های آفلاین از سرورهای اسکین Mojang استفاده نمی‌کنند؛ پس اسکین با ریسورس‌پک اعمال می‌شود و **فقط برای خودتان** دیده می‌شود. از Minecraft 1.8 به بعد کار می‌کند و فقط اسکین‌های ۶۴×۶۴ پذیرفته می‌شوند.
 - **نصاب امضا نشده است.** چون نصاب امضای دیجیتال ندارد، ممکن است Windows SmartScreen هشدار بدهد. گزینه‌ی «More info ← Run anyway» را بزنید.
 - **فقط ویندوز.** ویندوز ۱۰ و ۱۱ (۶۴ بیتی).
